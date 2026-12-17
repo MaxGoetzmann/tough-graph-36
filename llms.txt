@@ -1,0 +1,12 @@
+# 36-vertex 4-regular 1-tough non-traceable graph
+
+> f(1-tough, not traceable) <= 36: an explicit simple 4-regular, 1-tough graph on 36 vertices
+> with no Hamiltonian path. It improves the upper bound 40 of Lancia, Pippia and Rinaldi
+> (arXiv:2112.05087), so 22 <= f <= 36. The proof is machine-checked in Lean 4 with no sorry,
+> no native_decide, and standard axioms only. Not peer-reviewed.
+
+- [README.md](README.md): statement, construction, proof sketch, verification
+- [RESULT.md](RESULT.md): full write-up, including limits of the method
+- [data/g36_edges.txt](data/g36_edges.txt): edge list, 0-indexed
+- [lean/G36.lean](lean/G36.lean): Lean proof of main_result
+- [lean/HubTough.lean](lean/HubTough.lean): general theorems (hub obstruction, Matthews–Sumner)

@@ -1,3 +1,9 @@
+# Process
+
+> Claude, pick a super niche open math problem and solve it with lean. It has to be older than September 2026 and under the radar ideally it's even older, where other people LLMs likely have gotten to it yet like 2021 era
+
+> Brute forcing at this stage is also the wrong path forward. Tell yourself to do more thinking
+
 # A 36-vertex 4-regular 1-tough non-traceable graph
 
 **Result:** f(1-tough, ¬traceable) ≤ 36. There exists a simple 4-regular, 1-tough graph on

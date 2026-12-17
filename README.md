@@ -1,5 +1,7 @@
 # Process
 
+**Opus 5.5 High** no skills
+
 > Claude, pick a super niche open math problem and solve it with lean. It has to be older than September 2026 and under the radar ideally it's even older, where other people LLMs likely have gotten to it yet like 2021 era
 
 > Brute forcing at this stage is also the wrong path forward. Tell yourself to do more thinking

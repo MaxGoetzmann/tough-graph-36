@@ -1,12 +1,18 @@
-# 36-vertex 4-regular 1-tough non-traceable graph
+# 4-regular 1-tough non-traceable graphs: f <= 35
 
-> f(1-tough, not traceable) <= 36: an explicit simple 4-regular, 1-tough graph on 36 vertices
-> with no Hamiltonian path. It improves the upper bound 40 of Lancia, Pippia and Rinaldi
-> (arXiv:2112.05087), so 22 <= f <= 36. The proof is machine-checked in Lean 4 with no sorry,
-> no native_decide, and standard axioms only. Not peer-reviewed.
+> f(1-tough, not traceable) <= 35: an explicit simple 4-regular, 1-tough graph H35 on 35
+> vertices with no Hamiltonian path. It improves our earlier bound 36 (G36) and the bound 40 of
+> Lancia, Pippia and Rinaldi (arXiv:2112.05087), so 22 <= f <= 35. Both proofs are
+> machine-checked in Lean 4 with no sorry, no native_decide, and standard axioms only.
+> Not peer-reviewed.
 
-- [README.md](README.md): statement, construction, proof sketch, verification
-- [RESULT.md](RESULT.md): full write-up, including limits of the method
-- [data/g36_edges.txt](data/g36_edges.txt): edge list, 0-indexed
-- [lean/G36.lean](lean/G36.lean): Lean proof of main_result
+- [README.md](README.md): statements, constructions, proof sketches, build instructions
+- [RESULT35.md](RESULT35.md): H35 write-up (hand proofs, Lean proof outline, search, minimality)
+- [data/n35/H35_edges.txt](data/n35/H35_edges.txt): H35 edge list, 0-indexed
+- [lean/H35.lean](lean/H35.lean): Lean proof of H35 main_result
+- [lean/CutCount.lean](lean/CutCount.lean): path-edge counting across vertex sets
+- [lean/OneClaw.lean](lean/OneClaw.lean): claw-free except at one vertex + 2-connected => 1-tough
+- [RESULT.md](RESULT.md): G36 write-up, including limits of the hub-counting method
+- [data/g36_edges.txt](data/g36_edges.txt): G36 edge list, 0-indexed
+- [lean/G36.lean](lean/G36.lean): Lean proof of G36 main_result
 - [lean/HubTough.lean](lean/HubTough.lean): general theorems (hub obstruction, Matthews–Sumner)
